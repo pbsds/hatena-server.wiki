@@ -12,6 +12,6 @@ http://pbsds.net/projects/hatenatools
 * Site structure
 
 #### And the people who helped me make this:
-* Credits
+* [Credit](../wiki/Credits)
 
 (I'll expand on this little by little)
