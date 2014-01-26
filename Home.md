@@ -3,7 +3,7 @@ This documentation cover the files Hatenatools, which this server runs on, handl
 http://pbsds.net/projects/hatenatools
 
 #### Contents:
-* UGO file - Kind of an alternative to HTML files for Flipnote Hatena
+* [UGO format](../wiki/UGO-format) - Kind of an alternative to HTML files for Flipnote Hatena
 * PPM file - The format Flipnotes are stored in
 * TMB file - Contains metadata for a corresponding PPM file.
 * NTFT file - Bitmap image format
