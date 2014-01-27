@@ -17,7 +17,7 @@ Here you chose the connection you currently use:
 
 Hit "Change Settings" and press right until you reach "Proxy Settings". Press "Detailed Setup":
 
-![](http://i.imgur.com/IbfRURW.jpg)
+![](http://i.imgur.com/5N64Rx3.jpg)
 
 In these two fields you input the address and port of the server you want to use.
 
