@@ -1,6 +1,6 @@
 Here's a list of servers you can connect too:
 
-#### pbsds' "official" server**
+#### pbsds' "official" server
 * Address: *hatena.pbsds.net*
 * Port: 8080
 * Bandwidth: 5/20 Mbps
