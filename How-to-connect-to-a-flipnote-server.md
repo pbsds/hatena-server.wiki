@@ -23,8 +23,10 @@ In these two fields you input the address and port of the server you want to use
 
 ![](http://i.imgur.com/FGuZfSy.jpg)
 
-Hit save and perform the connection test. It will fail, but ignore that.
+Hit save and perform the connection test. If it succeeds, you're good to go!*
 
 If you can't connect to the Flipnote Server, make sure the connection works without the proxy and that the server still is online.
 
 Here's a list of servers you can choose among: [Server list](Server-list)
+
+*_connectivity test only tested on an european DSi_
