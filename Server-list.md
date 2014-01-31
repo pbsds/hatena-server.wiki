@@ -2,8 +2,8 @@ Here's a list of servers you can connect too:
 
 #### pbsds' "official" server
 A server hosted by the server creator pbsds.
-* Address: *hatena.pbsds.net*
-* Port: 8080
+* Address: **hatena.pbsds.net**
+* Port: **8080**
 * Bandwidth: 15GB/month cap
 * Location: Ireland
 
@@ -14,8 +14,8 @@ A server hosted by the server creator pbsds.
 ```text
 #### <name>
 <optional logo image and description, not too big>
-* Address: *<domain/ip>*
-* Port: *<port>*
+* Address: **<domain/ip>**
+* Port: **<port>**
 * Bandwidth: uplink and datacap
 * Location: <server location>
 ```
