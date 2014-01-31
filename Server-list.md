@@ -1,10 +1,11 @@
 Here's a list of servers you can connect too:
 
 #### pbsds' "official" server
+A server hosted by the server creator pbsds. It may end up being moved to **hatena2.pbsds.net** when when myhosting.com decides to work. The flipnotes won't be transfered.
 * Address: *hatena.pbsds.net*
 * Port: 8080
-* Bandwidth: 5/20 Mbps
-* Location: Norway
+* Bandwidth: 15GB/month cap
+* Location: Ireland
 
 
 
@@ -12,9 +13,9 @@ Here's a list of servers you can connect too:
 ### Format
 ```text
 #### <name>
-<optional logo image, not too big>
+<optional logo image and description, not too big>
 * Address: *<domain/ip>*
 * Port: *<port>*
-* Bandwidth: <uplink>/<downlink>
+* Bandwidth: uplink and datacap
 * Location: <server location>
 ```
