@@ -36,7 +36,7 @@ The offset to each section is: 8 + (4 * number of sections) + lengths of all pre
 ### Section #1, Table of Contents
 
 Read as a textfile. Each line contains tab separated values stored in plain text. URLs, numbers and strings can be found here.
-All the strings shown on the DSi are are UTF-16LE encoded in base64
+All the strings displayed on the DSi are UTF-16LE encoded in base64. The URLs can point to html pages, [PPM files](PPM-format) and UGO pages. When pointing to a UGO page the extention .uls is used instead of .ugo, but the DSi will still request .ugo from the server.
 
 The first value in each line defines what type of entry it is:
 * **0** - Layout options
@@ -45,7 +45,7 @@ The first value in each line defines what type of entry it is:
 * **3** - Unknown, believed to be the button going to a html page utilizing the POST function further defined with [[Meta_tags|Meta tags]]
 * **4** - Button/link with an icon or flipnote preview image
 
-Following these "type" indicators are differing values:
+Following these "type" indicators are differing amount of values:
 
 
 #### Type 0: Layout options
@@ -59,8 +59,10 @@ It has been seen as the following:
 * 1 - Buttons form a list. Has its own icon set.
 * 2 - Buttons form large squares the size of flipnote previews in a grid. Unlimited amount of entires. Has its own icon set.
 * 3 - Buttons form a list. Has its own icon set.
-* 4 - Buttons form a list. Has its own icon set.
-This value will be later referenced as the "Layout type".
+* 4 - Buttons form a list. May not have an icon set.
+This value will be later referenced as the "Layout Type".
+
+The icon sets have yet to be mapped, and #4 is just speculation.
 
 Any following values are yet to be understood.
 
@@ -82,7 +84,7 @@ Following the type indicator are 6 values:
 #### Type 2: Category
 
 An entry to the category drop-down-list available in Layout type 2.
-The values following the type indicator:
+The type indicator is followed by these 3 values:
 
 | Value # | Type            | Description                                                       |
 | :-----: |:---------------:|-------------------------------------------------------------------|
@@ -91,22 +93,42 @@ The values following the type indicator:
 | 3       | number          | Whether it the selected category or not. 0 is False and 1 is True |
 
 
-#### Type 3: POST (?)
+#### Type 3: POST
 
-Haven't bothered tampering with this one yet. Used as the "Post Flipnote" button when the Layout type is 2 pointing to a HTML page.
+This is the button seen in the lower right hand corner, which usually points to a html page. This page has a metatag in the <head> section which tells what to post where. This button can be seen as the "Post Flipnote" button when browsing flipnotes.
+
+The type indicator is followed by these 2 values:
+
+| Value # | Type            | Description             |
+| :-----: |:---------------:|-------------------------|
+| 1       | URL             | Points to the html page |
+| 2       | string (base64) | Buton label             |
 
 
 #### Type 4: Button
 
-This is a labeled button with either a icon or bitmap image pointing to either a UGO page or [[PPM_Files|flipnote PPM]].
-The number of values often differ, but these are always present:
+This is a labeled button with either a icon or bitmap image pointing to either a UGO page or [flipnote PPM](PPM-format).
+The number of values following the type indicator varies, but these are always present:
 
-| Value # | Type            | Description                                                                                                                                                          |
-| :-----: |:---------------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-! Value # | Type            | Description                                                                                                                                                          |
-| 1       | URL             | Points to the UGO/PPM page                                                                                                                                           |
-| 2       | number          | Icon index/trait. Values below 100 are accompanied with a file in section #2. Values from 100 and up are preexisting icons from the iconsets set by the Layout type. |
-| 3       | string (base64) | Button label                                                                                                                                                         |
+| Value # | Type            | Description                                |
+| :-----: |:---------------:|--------------------------------------------|
+| 1       | URL             | Points to the UGO/PPM page                 |
+| 2       | number          | Icon index/trait. Further explained below. |
+| 3       | string (base64) | Button label                               |
 
 
-It's currently a bit messy... I'll probably finish documenting this later, but now I'm off to bed --pbsds
+##### The icon index/trait:
+
+This value can mean several thing. When the Layout Type isn't 2, this is the index of the icon displayed by the label. Values from 100 and up are icon indexes from the preexisting iconset chosed in the Layout Type. Values from 0 to and including 99 are the icon index for the files in the stored in Section #2. UGO.py currently handles this wrong
+
+When the Layout Type is 2, this value can be either 0, 1, 2 or 3. These will add decorator to the button, like a red checkmark as in "read" for letters or a little green frog. I have not yet mapped these. 3 is undecorated and used in flipnote previews.
+If the trait is 3 and the URL ends with .ppm, the button's picture will be set to the preview bitmap stored in the next/matching TMB file found in Section #2.
+
+
+### Section #2, embedded files
+
+Here are all the embedded icons and TMB files stored. They're just appended on eachother.
+
+If the Layout Type isn't 2, then all the files are NTFT each 2048 bytes long. These pack out into 32x32 icons.
+
+If the Layout Type is 2, then all the files are TMB files, each 1696 bytes in length.
