@@ -4,8 +4,8 @@ Here's a list of servers you can connect too:
 A "official" server hosted by the server creator pbsds.
 * Address: **hatena.pbsds.net**
 * Port: **8080**
-* Bandwidth: 15GB/month data cap
-* Location: Ireland
+* Bandwidth: 5mbps, please be gentle :3
+* Location: Norway
 
 #### Yattaro's Testing server
 It won't be up anywhere near 24/7, but it's there.  I started it so that I could experiment with Python (since I'm an amateur) and see if we can do much else with it.  Feel free to connect when it's online.
