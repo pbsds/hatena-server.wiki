@@ -226,7 +226,9 @@ Then comes the audio data.
 
 * Then comes sound effect #3(if used)
 
-The sound data appears to be PCM, 1 channel, 8 bits per sample, at 4096 Hz. When played back with these parameters, the audio is quite audible, BUT there is a lot of background hiss. Proper decoding is yet to be figured out.
+The sound data is 4bit ADPCM with reversed nibbles @ 8kHz.
+
+You can decode the sound yourself with "sox -t ima -N [input] [output]"
 
 ## Signature
 
