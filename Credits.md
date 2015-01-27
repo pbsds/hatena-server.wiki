@@ -6,6 +6,7 @@ These are the people who've made this possible:
 * [Nick Swarr] - base64 in [UGO] files and embedded NTFT files. He's currently making a Hatena server in coffeescript aswell.
 * [JSAfive] - He ripped and provided files from the original Flipnote Hatena, as it was before it went down.
 * [Austin Burk] - A few meta tags and http headers. He's currently working on a [PHP server][Austin Burk] using [Hatenatools].
+* [Midmad] and [WDLmaster] for pinpointing the sound codec.
 
 [Steven]: http://www.dsibrew.org/wiki/User:Steven
 [pbsds]: https://github.com/pbsds
@@ -17,3 +18,5 @@ These are the people who've made this possible:
 [Hatenatools]: http://pbsds.net/projects/hatenatools
 [UGO]: UGO-format
 [PPM]: PPM-format
+[Midmad]: http://h.hatena.com/Midmad/316610728937758178
+[WDLmaster]: http://www.hcs64.com/mboard/forum.php?showthread=39795
