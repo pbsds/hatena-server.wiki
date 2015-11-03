@@ -1,7 +1,7 @@
 Here's a list of servers you can connect too:
 
-#### pbsds' "official" server
-A "official" server hosted by the server creator pbsds.
+#### pbsds' proof-of-concept server
+A server hosted by the creator, pbsds.
 * Address: **hatena.pbsds.net**
 * Port: **8080**
 * Bandwidth: 5mbps, please be gentle :3
