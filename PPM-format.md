@@ -1,4 +1,5 @@
 *Copied and modified from [dsibrew.org](http://dsibrew.org/wiki/Flipnote_Files/PPM)*
+*Because of the faulty bot-detection on edits, i'm unable to update the information over there*
 
 The flipnotes animation on Flipnote Studio are stored in a format called PPM.
 PPM files are normally stored on the SD card in the following folder:
