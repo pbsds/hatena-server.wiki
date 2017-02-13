@@ -15,7 +15,7 @@ It won't be up anywhere near 24/7, but it's there.  I started it so that I could
 * Location: Louisiana, United States
 
 #### Freenote
-Hello there! Recently I started a flipnote server. Everything will be rewritten in PHP, we will have: Chatrooms, Keyboard Chatrooms, Comments, Creators Rooms, Color Stars, A Reporting System and even an Admin Dashboard!
+Hello there! Recently I started a flipnote server. Everything will be rewritten in PHP, we will have: Channels, Chatrooms, Keyboard Chatrooms, Comments, Creators Rooms, Color Stars, A Reporting System and even an Admin Dashboard!
 * Address: ds.freenote.ml
 * Port: **80**, **8080**(Test Server)
 * Bandwidth: 100Mbps down, 20 Mbps up. No datacap.
