@@ -20,6 +20,12 @@ Hello there! Recently I started a flipnote server. Everything will be rewritten 
 * Port: **80**, **8080**(Test Server)
 * Bandwidth: 100Mbps down, 20 Mbps up. No datacap.
 * Location: Oregon, United States
+#### AngusBeef Flipnode
+This is my all new Flipnote server. I can guarantee that this will be running 24/7, and have gone through and tested everything.
+* Address: **node.angusbeefgaming.net**
+* Port: **25565**
+* Bandwidth: 5Mbps uplink, no datacap
+* Location: Washington, USA
 
 ### Format
 ```text
