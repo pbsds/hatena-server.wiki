@@ -24,7 +24,7 @@ The full release should be coming soon. Look forward to comments, creators rooms
 #### AngusBeef Flipnode
 This is my all new Flipnote server. I can guarantee that this will be running 24/7, and have gone through and tested everything.
 * Address: **angusbeefgaming.net**
-* Port: **25565**
+* Port: **8080**
 * Bandwidth: 5Mbps uplink, no datacap
 * Location: Washington, USA
 
