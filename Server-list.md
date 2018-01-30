@@ -2,9 +2,10 @@ Here's a list of servers you can connect too:
 
 #### pbsds' proof-of-concept server
 A server hosted by the creator, pbsds.
+Upload functionality has been removed due to abuse, and all contents have been removed. The server remains live as a proof-of-concept
 * Address: **hatena.pbsds.net**
 * Port: **8080**
-* Bandwidth: 5mbps, please be gentle :3
+* Bandwidth: 5mbps
 * Location: Norway
 
 #### Yattaro's Testing server
