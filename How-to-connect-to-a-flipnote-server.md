@@ -15,9 +15,9 @@ Here you chose the connection you currently use:
 
 ![](http://i.imgur.com/IbfRURW.jpg)
 
-Hit "Change Settings" and press right until you reach Auto-Obtain DNS. Press "Detailed Setup":
+Hit "Change Settings" and press right until you reach Auto-Obtain DNS. Press "Detailed Setup". Enter the following:
 
-![](https://i.ibb.co/vYQnVDT/image.jpg)
+![](https://i.ibb.co/WnkNzMc/Untitled.png)
 
 Go to "Proxy Settings". Press "Detailed Setup":
 
