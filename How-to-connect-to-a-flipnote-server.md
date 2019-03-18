@@ -17,7 +17,7 @@ Here you chose the connection you currently use:
 
 Hit "Change Settings" and press right until you reach Auto-Obtain DNS. Press "Detailed Setup". Enter the following:
 
-![](https://i.ibb.co/WnkNzMc/Untitled.png)
+![](https://cdn-ak.f.st-hatena.com/images/fotolife/a/austinburk/20181224/20181224143021.png)
 
 Go to "Proxy Settings". Press "Detailed Setup":
 
