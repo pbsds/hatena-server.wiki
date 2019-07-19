@@ -19,6 +19,10 @@ Hit "Change Settings" and press right until you reach Auto-Obtain DNS. Press "De
 
 ![](https://cdn-ak.f.st-hatena.com/images/fotolife/a/austinburk/20181224/20181224143021.png)
 
+**Update:** Instead of using Sudomemo's DNS, you could use Team Kaeru's DNS:
+Set the *Primary DNS* to 178.062.043.212 and *Secondary DNS* to 001.001.001.001.
+
+
 Go to "Proxy Settings". Press "Detailed Setup":
 
 ![](http://i.imgur.com/5N64Rx3.jpg)
