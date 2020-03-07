@@ -32,7 +32,7 @@ This is my all new Flipnote server. I can guarantee that this will be running 24
 This is the server of SudoMemo user: Vincent.
 This server might go 20/4/7 since the server would run all night.
 Made with pbsds hatena-server.
-* Address: **192.168.0.95**
+* Address: **HGSNote.dynu.net**
 * Port: **8080**
 * Bandwidth: ?
 * Location: Arizona, USA
