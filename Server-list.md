@@ -29,9 +29,10 @@ This is my all new Flipnote server. I can guarantee that this will be running 24
 * Bandwidth: 5Mbps uplink, no datacap
 * Location: Washington, USA
 ### HGSNote
-This is the server of SudoMemo user: Vincent.
-This server might go 20/4/7 since the server would run all night.
-Made with pbsds hatena-server.
+Hello people.
+This is my own flipnote server. It doesn't have to much functionality yet.
+This server will go 20/4/7, since it can handle that.
+I will try to work on other features.
 * Address: **HGSNote.dynu.net**
 * Port: **8080**
 * Bandwidth: ?
