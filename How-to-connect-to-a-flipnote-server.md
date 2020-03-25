@@ -1,6 +1,6 @@
 Setting up the DSi to connect to a server is pretty simple:
 
-Make sure you have Flipnote Studio installed. Once the proxy is configured you won't be able to access other services until removing it again.
+Make sure you have Flipnote Studio installed.
 
 Head into the settings:
 
@@ -22,18 +22,9 @@ Hit "Change Settings" and press right until you reach Auto-Obtain DNS. Press "De
 **Update:** Instead of using Sudomemo's DNS, you could use Team Kaeru's DNS:
 Set the *Primary DNS* to 178.062.043.212 and *Secondary DNS* to 001.001.001.001.
 
-
-Go to "Proxy Settings". Press "Detailed Setup":
-
-![](http://i.imgur.com/5N64Rx3.jpg)
-
-In these two fields you input the address and port of the server you want to use.
-
-![](http://i.imgur.com/FGuZfSy.jpg)
-
 Hit save and perform the connection test. If it succeeds, you're good to go!*
 
-If you can't connect to the Flipnote Server, make sure the connection works without the proxy and that the server still is online.
+If you can't connect to the Flipnote Server, make sure the connection works without the DNS change and that the server still is online.
 
 Here's a list of servers you can choose among: [Server list](Server-list)
 
