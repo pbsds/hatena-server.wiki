@@ -1,1 +1,0 @@
-Very soon this will be a new flipnote hatena server powered by hatena-server from pbsds
