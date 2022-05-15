@@ -28,6 +28,14 @@ This is my all new Flipnote server. I can guarantee that this will be running 24
 * Port: **8080**
 * Bandwidth: 5Mbps uplink, no datacap
 * Location: Washington, USA
+
+#### FaithNote
+A new flipnote hatena server based on hatena-server from pbsds and its being pushed to the limits
+* Address: **Soon**
+* Port: **Soon**
+* Bandwidth: Unknown
+* Location: Unknown
+
 ### Format
 ```text
 #### <name>
