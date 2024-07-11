@@ -17,6 +17,8 @@ Upload functionality has been removed due to abuse, and all contents have been r
 * Bandwidth: 51.34 Mbit/s DOWN, 50.87 Mbit/s UP
 * Location: United Kingdom
 <br>
+You can find a nice, simple guide on how to connect at https://www.reximemo.net/join
+<br>
 
 #### Yattaro's Testing server
 It won't be up anywhere near 24/7, but it's there.  I started it so that I could experiment with Python (since I'm an amateur) and see if we can do much else with it.  Feel free to connect when it's online.
