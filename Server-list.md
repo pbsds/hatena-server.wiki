@@ -14,10 +14,9 @@ Upload functionality has been removed due to abuse, and all contents have been r
 <br>RexiMemo is a new Flipnote Hatena revival service, with the goal of being a nice FOSS alternative to that one big server *cough*.
 * Address: reximemo.net
 * Port: **8080**
+* You can find a nice, simple guide on how to connect at https://www.reximemo.net/join/
 * Bandwidth: 51.34 Mbit/s DOWN, 50.87 Mbit/s UP
 * Location: United Kingdom
-<br>
-You can find a nice, simple guide on how to connect at https://www.reximemo.net/join
 <br>
 
 #### Yattaro's Testing server
