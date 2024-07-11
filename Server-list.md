@@ -16,7 +16,7 @@ Upload functionality has been removed due to abuse, and all contents have been r
 * Port: **8080**
 * You can find a nice, simple guide on how to connect at https://www.reximemo.net/join/
 * Bandwidth: 51.34 Mbit/s DOWN, 50.87 Mbit/s UP
-* Location: United Kingdom
+* Location: London, United Kingdom
 <br>
 
 #### Yattaro's Testing server
