@@ -7,9 +7,9 @@ Upload functionality has been removed due to abuse, and all contents have been r
 * Port: **8080**
 * Bandwidth: 5mbps
 * Location: Norway
-
 <br>
 
+#### RexiMemo!
 ![RexiMemo Logo](https://github.com/reximemo/reximemo.github.io/blob/main/assets/rexilogo.png?raw=true)
 <br>RexiMemo is a new Flipnote Hatena revival service, with the goal of being a nice FOSS alternative to that one big server *cough*.
 * Address: reximemo.net
