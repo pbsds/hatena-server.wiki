@@ -11,7 +11,7 @@ Upload functionality has been removed due to abuse, and all contents have been r
 <br>
 
 ![RexiMemo Logo](https://github.com/reximemo/reximemo.github.io/blob/main/assets/rexilogo.png?raw=true)
-RexiMemo is a new Flipnote Hatena revival service, with the goal of being a nice FOSS alternative to that one big server *cough*.
+<br>RexiMemo is a new Flipnote Hatena revival service, with the goal of being a nice FOSS alternative to that one big server *cough*.
 * Address: reximemo.net
 * Port: **8080**
 * Bandwidth: 51.34 Mbit/s DOWN, 50.87 Mbit/s UP
