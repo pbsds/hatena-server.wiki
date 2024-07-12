@@ -11,7 +11,7 @@ Upload functionality has been removed due to abuse, and all contents have been r
 
 #### RexiMemo!
 ![RexiMemo Logo](https://github.com/reximemo/reximemo.github.io/blob/main/assets/rexilogo.png?raw=true)
-<br>RexiMemo is a new Flipnote Hatena revival service, with the goal of being a nice FOSS alternative to other similar services.
+<br>RexiMemo is a new Flipnote Hatena revival service, with the goal of being a nice FOSS alternative to other similar Flipnote Hatena revival services.
 It is not recommended to connect via the Sudomemo DNS, you should use the one found on page linked below.
 * Address: reximemo.net
 * Port: **8080**
