@@ -10,7 +10,7 @@ They are commonly found embedded in [UGO files](../wiki/UGO-format)
 * Preview frame index
 * Original author name (UCS-2)
 * Last Edited By author name (UCS-2)
-* Username (UCS-2) (i don't known exactly what it means)
+* Username (UCS-2) (i don't know exactly what it means)
 * Original author ID
 * Editor author ID - the last user to save the file
 * Original Filename
